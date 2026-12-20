@@ -1,5 +1,3 @@
-# sabafshin-tech
-
 Personal software projects by Afshin Sabahi.
 
 ## What this is
